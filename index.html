@@ -208,12 +208,16 @@
     </section>
     </main>
   <script>     (function () {       "use strict";        /* ---------------------------------------------------------          Exact Game Data strictly from Chapter 4          Total max score: 5 + 4 + 3 + 3 + 3 = 18 points       --------------------------------------------------------- */       const LEVELS = [         {           id: 1,           title: "What does accessible mean?",           typeLabel: "Multiple choice · One answer",           prompt: "Which quality means a report is easy for its intended readers to understand and use? Choose one answer.",           mode: "singleChoice",           slots: [             { id: "answer", label: "Your answer", expectedCardId: "c2" }           ],           cards: [             { id: "c1", text: "Based on fact" },             { id: "c2", text: "Accessible" },             { id: "c3", text: "Accurate" },             { id: "c4", text: "Complete" },             { id: "c5", text: "Compiled by people who are competent" }           ],           explanation: "Technical reports are only of value if they are based on fact, accessible, accurate, complete, and compiled by people who are competent."         },         {           id: 2,
-          title: "From information to knowledge",
-          typeLabel: "Multiple choice · One answer",
-          prompt: "After raw data is translated into information, what does that lead to? Choose one answer.",
-          mode: "singleChoice",
-          maxScore: 4,
-          slots: [{ id: "answer", label: "Your answer", expectedCardId: "c4" }],
+          title: "From raw data to knowledge",
+          typeLabel: "Put in the correct order",
+          prompt: "Arrange these four statements in the order they happen, from gathering raw data to gaining knowledge.",
+          mode: "exact",
+          slots: [
+            { id: "s1", label: "Step 1", expectedCardId: "c1" },
+            { id: "s2", label: "Step 2", expectedCardId: "c2" },
+            { id: "s3", label: "Step 3", expectedCardId: "c3" },
+            { id: "s4", label: "Step 4", expectedCardId: "c4" }
+          ],
           cards: [
             { id: "c1", text: "Raw data must be gathered" },
             { id: "c2", text: "Raw data is essentially useless in a technical report" },
